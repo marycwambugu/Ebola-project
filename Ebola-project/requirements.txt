@@ -1,0 +1,5 @@
+fastapi>=0.110
+uvicorn[standard]>=0.29
+anthropic>=0.40   # Claude API, for /ask and alert explanations
+pytest>=8
+pyserial>=3.5   # only needed for a real micro:bit over USB
